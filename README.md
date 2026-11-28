@@ -2,9 +2,14 @@
 
 CLI инструмент на python для проверки целостности файлов с помощью SHA-256.
 
-## Запуск
+## Запуск и установка
 
-В терминале из папки проекта выполните:
+В linux:
+```bash
+git clone https://github.com/nothingdev-hub/itmoscow
+cd itmoscow/app
+```
+затем:
 
 ```bash
 python main.py
@@ -27,5 +32,5 @@ python main.py
 ## Структура
 
 - `main.py` — запуск меню.
-- `modules` — функции программы.
+- `modules.py` — функции программы.
 - `hashes.json` — сохранённые контрольные суммы (создаётся автоматически).
