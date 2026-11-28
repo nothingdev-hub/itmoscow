@@ -17,7 +17,7 @@ python main.py
 или
 
 ```bash
-python main.py
+python3 main.py
 ```
 
 
