@@ -2,7 +2,7 @@ import hashlib
 import json
 import os
 
-DATABASE = "hashes.json"
+db = "hashes.json"
 def ctrlhash(path):
     if not os.path.isfile(path):
         raise FileNotFoundError(f"Не найден файл: {path}")
@@ -18,11 +18,11 @@ def ctrlhash(path):
     return sha256.hexdigest()
 
 def load():
-    if not os.path.exists(DATABASE):
+    if not os.path.exists(db):
         return {}
 
     try:
-        with open(DATABASE, "r", encoding="utf-8") as file:
+        with open(db, "r", encoding="utf-8") as file:
             data = json.load(file)
 
         if not isinstance(data, dict):
@@ -36,7 +36,7 @@ def load():
         return {}
 
 def save(hashes):
-    with open(DATABASE, "w", encoding="utf-8") as file:
+    with open(db, "w", encoding="utf-8") as file:
         json.dump(hashes, file, indent=4, ensure_ascii=False)
 
 
